@@ -1,0 +1,49 @@
+name: Profile analytics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.repository == 'Rishi85210/Rishi85210'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate analytics and public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile_analytics.py
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Rishi85210
+          outputs: generated/github-snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: Rishi85210
+      - name: Collect calendar
+        run: cp profile-3d-contrib/profile-night-green.svg generated/
+      - name: Publish generated assets
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: generated
+          keep_history: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Update README activity
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh public profile activity'
+            git push origin HEAD:main
+          fi
