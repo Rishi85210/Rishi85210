@@ -54,24 +54,21 @@
   <img src="https://raw.githubusercontent.com/Rishi85210/Rishi85210/output/streak.svg" alt="Contribution streak" />
 </div>
 
-<details>
-<summary>Contribution graph and 3D calendar</summary>
+### Contribution graph and 3D calendar
 
 ![Activity graph](https://raw.githubusercontent.com/Rishi85210/Rishi85210/output/activity.svg)
 
 ![3D calendar](https://raw.githubusercontent.com/Rishi85210/Rishi85210/output/profile-night-green.svg)
 
-</details>
 
-<details>
-<summary>Contribution snake</summary>
+
+### Contribution snake
 
 ![Contribution snake](https://raw.githubusercontent.com/Rishi85210/Rishi85210/output/github-snake-dark.svg)
 
-</details>
 
-<details>
-<summary>Recent public activity</summary>
+
+### Recent public activity
 
 <!-- ACTIVITY:START -->
 - 2026-12-12 — PullRequestReview in [Rishi85210/Rishi85210](https://github.com/Rishi85210/Rishi85210)
@@ -80,10 +77,9 @@
 - 2026-11-17 — Create in [Rishi85210/skills-introduction-to-github](https://github.com/Rishi85210/skills-introduction-to-github)
 <!-- ACTIVITY:END -->
 
-</details>
 
-<details>
-<summary>Featured public repositories</summary>
+
+### Featured public repositories
 
 <!-- PROJECTS:START -->
 - [nexacore-technologies](https://github.com/Rishi85210/nexacore-technologies) — CSS · ⭐ 0
@@ -92,4 +88,4 @@
 - [portfolio](https://github.com/Rishi85210/portfolio) — Repository · ⭐ 0
 <!-- PROJECTS:END -->
 
-</details>
+
