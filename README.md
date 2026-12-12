@@ -54,36 +54,32 @@
   <img src="https://raw.githubusercontent.com/Rishi85210/Rishi85210/output/streak.svg" alt="Contribution streak" />
 </div>
 
-<details>
-<summary>Contribution graph and 3D calendar</summary>
+### Contribution graph and 3D calendar
 
 ![Activity graph](https://raw.githubusercontent.com/Rishi85210/Rishi85210/output/activity.svg)
 
 ![3D calendar](https://raw.githubusercontent.com/Rishi85210/Rishi85210/output/profile-night-green.svg)
 
-</details>
 
-<details>
-<summary>Contribution snake</summary>
+
+### Contribution snake
 
 ![Contribution snake](https://raw.githubusercontent.com/Rishi85210/Rishi85210/output/github-snake-dark.svg)
 
-</details>
 
-<details>
-<summary>Recent public activity</summary>
+
+### Recent public activity
 
 <!-- ACTIVITY:START -->
 Activity will appear after the first successful workflow run.
 <!-- ACTIVITY:END -->
 
-</details>
 
-<details>
-<summary>Featured public repositories</summary>
+
+### Featured public repositories
 
 <!-- PROJECTS:START -->
 [Explore repositories](https://github.com/Rishi85210?tab=repositories)
 <!-- PROJECTS:END -->
 
-</details>
+
