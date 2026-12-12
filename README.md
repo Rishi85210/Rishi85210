@@ -74,7 +74,10 @@
 <summary>Recent public activity</summary>
 
 <!-- ACTIVITY:START -->
-Activity will appear after the first successful workflow run.
+- 2026-12-12 — PullRequestReview in [Rishi85210/Rishi85210](https://github.com/Rishi85210/Rishi85210)
+- 2026-11-22 — Push in [Rishi85210/nexacore-technologies](https://github.com/Rishi85210/nexacore-technologies)
+- 2026-11-18 — Watch in [satwiksps/GSoC_archive_2026](https://github.com/satwiksps/GSoC_archive_2026)
+- 2026-11-17 — Create in [Rishi85210/skills-introduction-to-github](https://github.com/Rishi85210/skills-introduction-to-github)
 <!-- ACTIVITY:END -->
 
 </details>
@@ -83,7 +86,10 @@ Activity will appear after the first successful workflow run.
 <summary>Featured public repositories</summary>
 
 <!-- PROJECTS:START -->
-[Explore repositories](https://github.com/Rishi85210?tab=repositories)
+- [nexacore-technologies](https://github.com/Rishi85210/nexacore-technologies) — CSS · ⭐ 0
+- [skills-introduction-to-github](https://github.com/Rishi85210/skills-introduction-to-github) — Repository · ⭐ 0
+- [campus_hub](https://github.com/Rishi85210/campus_hub) — TypeScript · ⭐ 0
+- [portfolio](https://github.com/Rishi85210/portfolio) — Repository · ⭐ 0
 <!-- PROJECTS:END -->
 
 </details>
