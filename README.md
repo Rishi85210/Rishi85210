@@ -1,108 +1,41 @@
-🚀 OPERATION SDE | THE MISSION
+# Hi, I'm Rishikesh Raj 👋
 
-From Learner to Software Engineer.
+I'm interested in building useful software and making applications more reliable. I have hands-on exposure to **QA engineering** and **web development**, and I enjoy learning by building and testing real projects.
 
-MISSION STATUS: 🟠 ACTIVE
-TARGET: Software Development Engineer (SDE-1)
-TIMELINE: 6 MONTHS
-PRIMARY OBJECTIVE: Become industry-ready for top product-based technology companies.
+- 🔭 Working on: web development projects and improving my software testing skills
+- 🧪 QA tools: Jira, Selenium, Postman
+- 💻 Technologies: JavaScript, TypeScript, React, Next.js, Tailwind CSS
+- 📊 Other tools: Excel, Microsoft Word, Git, and GitHub
 
----
+## Featured projects
 
-🎯 THE MISSION
+### [CampusHub](https://github.com/Rishi85210/campus_hub)
+A campus-focused platform built with Next.js, TypeScript, Tailwind CSS, and Supabase. It includes authentication, shared resources, group chat, doubt discussions, and task tracking.
 
-I am on a mission to become a Software Development Engineer.
+### [NexaCore Technologies](https://github.com/Rishi85210/nexacore-technologies)
+A responsive technology-company website built with HTML, CSS, and JavaScript.
 
-This repository is my public engineering journey. Every concept learned, every coding problem solved, every project built, and every challenge overcome will be documented here.
+## Skills & tools
 
-I am not here just to collect certificates or complete tutorials.
+**Development**
+  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=fff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=fff)
 
-I am here to develop the ability to think like an engineer, solve complex problems, and build real-world software.
+**Testing & productivity**
 
-⚔️ THE BATTLE PLAN
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=fff)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=fff)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=fff)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=fff)
 
-Phase| Mission| Status
-01| Master Programming & OOP| 🔒 Pending
-02| Conquer Data Structures & Algorithms| 🔒 Pending
-03| Master Core Computer Science| 🔒 Pending
-04| Build Full-Stack Applications| 🔒 Pending
-05| Understand System Design| 🔒 Pending
-06| Prepare for SDE Interviews| 🔒 Pending
+## Connect
 
-🧠 THE SKILL ARSENAL
-
-Programming
-
-- [ ] Java / C++ / Python
-- [ ] Object-Oriented Programming
-- [ ] Problem Solving
-- [ ] Time & Space Complexity
-
-Data Structures & Algorithms
-
-- [ ] Arrays & Strings
-- [ ] Linked Lists
-- [ ] Stack & Queue
-- [ ] Hashing
-- [ ] Recursion & Backtracking
-- [ ] Trees & Graphs
-- [ ] Greedy Algorithms
-- [ ] Dynamic Programming
-
-Development
-
-- [ ] HTML, CSS & JavaScript
-- [ ] React.js & Next.js
-- [ ] Node.js & REST APIs
-- [ ] SQL & Database Design
-- [ ] Git & GitHub
-- [ ] Docker & Cloud Fundamentals
-
-Computer Science
-
-- [ ] DBMS
-- [ ] Operating Systems
-- [ ] Computer Networks
-- [ ] Software Engineering
-- [ ] System Design
-
-🛠️ ENGINEERING MISSIONS
-
-Projects that will demonstrate my ability to turn ideas into working software.
-
-- [ ] Smart Hybrid Attendance System
-- [ ] Inventory Management SaaS
-- [ ] AI-Powered Learning Platform
-
-📈 THE SCOREBOARD
-
-Achievement| Target
-DSA Problems| 250+
-Real-World Projects| 3
-Core CS Subjects| 4
-Mock Interviews| 10+
-Daily Coding| Consistent
-
-📅 DAILY ORDERS
-
-- Write code every day.
-- Solve problems, not just watch solutions.
-- Understand the logic before moving forward.
-- Build projects that solve real problems.
-- Document progress on GitHub.
-- Revise, improve and repeat.
-
-🏁 THE FINAL TARGET
-
-Earn the skills. Build the proof. Crack the interview.
-
-Target companies: Google | Microsoft | Amazon | Adobe | Flipkart and other product-based companies.
+- GitHub: [@Rishi85210](https://github.com/Rishi85210)
 
 ---
 
-«"The mission is not to look like a software engineer. The mission is to become one."»
-
-STATUS: MISSION ACTIVE. NO SHORTCUTS. JUST PROGRESS. 🔥
-
-Started: December 2026
-Repository: My SDE Mission Log
+*Learning, building, testing, and improving — one project at a time.*
